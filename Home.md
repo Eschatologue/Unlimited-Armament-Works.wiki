@@ -16,10 +16,6 @@ UNLIMITED ARMAMENT WORKS WIKI
 
 This wiki which is still **WORKS IN PROGRESS** and also the continuation of the old abandoned Heavy Armaments wiki will eventually contain everything you need to know about Unlimited Armament Works.
 
-Being relatively one of the simpler mod out there, I really hope whoever played this or read this enjoys what have I created. 
-
-### Made by Eschatologue
-
 </div>
 
 <h2 align="center"> ABOUT </h2>
@@ -29,7 +25,11 @@ Unlimited Armament Works [UAW] is a sequel to the old [Heavy Armaments Industrie
 
 Unlimited Armament Works expands Mindustry vanilla content, themed around old ancient technology recovered from the ruins of the old world, such as Tanks, Monitor Warships, Torpedo Destroyers, Helicopters, and many more in the future! You might wanna store up some oil because this mod uses that liquid very extensively.
 
-Designed to be played side by side with vanilla and even with or against other mods. Though keep in mind that UAW revolves around being played side by side with vanilla, facing it against overpowered mods will give disappointing results.  
+Designed to be played side by side with vanilla and even with or against other mods. Though keep in mind that UAW revolves around being played side by side with vanilla, facing it against overpowered mods will give disappointing results.
+
+Being relatively one of the simpler mod out there, I really hope whoever played this or read this enjoys what have I created. Thank you very much for your time
+
+**Made by Eschatologue**
 
 </div>
 
