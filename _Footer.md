@@ -1,0 +1,1 @@
+![](https://github.com/Eschatologue/Unlimited-Armament-Works/blob/master/wikibadge/made-by-eschatologue.svg)
