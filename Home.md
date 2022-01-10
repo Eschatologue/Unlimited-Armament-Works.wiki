@@ -29,8 +29,6 @@ Designed to be played side by side with vanilla and even with or against other m
 
 Being relatively one of the simpler mod out there, I really hope whoever played this or read this enjoys what have I created. Thank you very much for your time
 
-![esc](https://github.com/Eschatologue/Unlimited-Armament-Works/blob/master/wikibadge/made-by-eschatologue.svg)
-
 </div>
 
 <div align="center">
