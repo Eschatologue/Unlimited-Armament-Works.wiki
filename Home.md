@@ -23,7 +23,7 @@ This wiki which is still **WORKS IN PROGRESS** and also the continuation of the 
 
 Unlimited Armament Works [UAW] is a sequel to the old [Heavy Armaments Industries](https://github.com/Eschatologue/Heavy-Armaments-Industries) written in Java, unfortunately being in java, the mod no longer supports IOS devices.
 
-Unlimited Armament Works expands Mindustry vanilla content, themed around old ancient technology recovered from the ruins of the old world, such as Tanks, Monitor Warships, Torpedo Destroyers, Helicopters, and many more in the future!.
+Unlimited Armament Works expands Mindustry vanilla content, themed around old technology recovered from the ruins of the old world, such as Tanks, Monitor Warships, Torpedo Destroyers, Helicopters, and many more in the future!.
 
 Designed to be played side by side with vanilla and even with or against other mods. Though keep in mind that UAW revolves around being played side by side with vanilla, facing it against overpowered mods will give disappointing results.
 
