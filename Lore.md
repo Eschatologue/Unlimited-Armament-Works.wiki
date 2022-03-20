@@ -1,7 +1,7 @@
 # The World 
 Along with modding, I also enjoy writing stories, am I good at it? Of course not, English is not even my native language, so please try your best at the very least to tolerate this grammarly butchered incomprehinsable story of an overrated concept!
 
-The lore of Unlimited Armament Works is set on an fictional planet named Terra, a lush green world with giant continent and vast ocean, home to more than 12 billion of its denized known as "Human".
+The lore of Unlimited Armament Works is set on an fictional planet named Terra, a lush green world with giant continent and vast ocean, home to more than 12 billion of its denizen known as "Human".
 
 ## Planet Terra
 Once known for its blue skies and vast oceans, complimented by lush green fields with prospering urban cities, now left a smoldering husk of its former glory. Ashes and smoke saturates the sky, mother nature wrath unleashed in a form of unrelenting catathastrope and erratic climate, while its denizen stripped of their safe home and their beloved families, seeking refuge on what remains of the old world before the 'Heavens Fall'.
