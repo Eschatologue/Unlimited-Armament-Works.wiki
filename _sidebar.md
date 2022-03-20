@@ -1,7 +1,14 @@
-<h1 align="center"> UAW </h1>
-
 <div align="center">
 
 ![](https://github.com/Eschatologue/Unlimited-Armament-Works/blob/master/assets/icon.png)
 
-</p>
+</div>
+
+<h1 align="center"> Navigation </h1>
+
+<div align="center">
+
+[![](https://github.com/Eschatologue/Unlimited-Armament-Works/blob/master/markdown-resources/wiki/button-home.svg)](https://github.com/Eschatologue/Unlimited-Armament-Works/wiki)
+[![](https://github.com/Eschatologue/Unlimited-Armament-Works/blob/master/markdown-resources/wiki/button-lore.svg)](https://github.com/Eschatologue/Unlimited-Armament-Works/wiki/Lore)
+
+</div>
