@@ -1,33 +1,26 @@
-# The World 
+# The World
+
 Along with modding, I also enjoy writing stories, am I good at it? Of course not, English is not even my native language, so please try your best at the very least to tolerate this grammarly butchered incomprehinsable story of an overrated concept!
 
-The lore of Unlimited Armament Works is set on an fictional planet named Terra, a lush green world with giant continent and vast ocean, home to more than 12 billion of its denizen known as "Human".
+The lore of Unlimited Armament Works is set on an fictional planet named Terra, a lush green world with giant continent and vast ocean, home to more than 7 billion of its denizen known as "Human".
 
-## Planet Terra
-Once known for its blue skies and vast oceans, complimented by lush green fields with prospering urban cities, now left a smoldering husk of its former glory. Ashes and smoke saturates the sky, mother nature wrath unleashed in a form of unrelenting catathastrope and erratic climate, while its denizen stripped of their safe home and their beloved families, seeking refuge on what remains of the old world before the 'Heavens Fall'.
+---
 
-## The Heavens Fall
-A series of multiple cathasthropes that befall upon Terra, includes but not limited to; tsunamis, earthquakes, hurricanes, sudden and rapid temparture flunctuation, volcanic eruption, etc. Concecutively happening in the most unexpected location all at the same time with increasing intensity within a short span of 1 year.
+<h1 align = "center"> 
+INTRODUCTION
+</h1>
 
-Despite its threat, humanity did not unite and instead uses it as an excuse to justify their own interest. World leaders bickered with eachother, politicians lies to its citizen, looting, mass murder, even genocide. Every worst form of hummanity intensified and multiplied. If the Heavens Fall did not crush hummanity enough, they themselves will.
+It goes by many names, "The Darkest Year", "The Great Catastrophe", "The Apocalypse" and many other, but it was commonly known as "The Heavens Fall". While a lot of the scientific community disliked the idea of religion and God itself, none would argue that what happened that time within one year if anything was divine punishment for us.
 
-In the first few months, changes are mostly unnoticable, rising sea level, increased volcanic and teutonic activities, mild temperature flunctuation, and mass unexpected animal migrations. Of course Terran scientiest has noticed this strange events and warn their leaders, but of course this has been cast aside as "irrelevant".
+The Heavens Fall is a disaster of unparalleled cruelty, even calling it a genocide upon humanity would downplay the severity of this tragedy. Within 1 year, it managed to wipe out billions of souls, leaving only a few hundred million to fend themselves in a smoldering remain of their once-great civilization.
 
-### The First Catasthrope
-A day that every Terran citizen will remember, and the mark of what soon will end them.
+"Is that true, sir? Then how are we here right now?" one of my students asked me during one of our history lectures. I mean they got the right question, after all The Heavens Fall happened nearly a century ago, and those who experienced the disaster already mostly perished, leaving the younger generation puzzled as to what happened to the past predicament.
 
-"Suddenly, without warning, tenths of million souls dissapeared, burried beneath the metropolis they once lives."
+Unfortunately, the answer to that is debatable at most, if you take a look at the raw data and see how many lives were lost in the span of that 1 year, it's easy to draw a conclusion that the rest of our race would just perish from the aftermath alone. Many sovereign nations just straight up collapsed overnight, its citizen don't even have time to evacuate to surrounding neighbors. It's the biggest humanitarian that we ever experienced.
 
-The First Catasthrope is a volcanic disaster that marked the beginning of the Heavens Fall, occured in the Far East. A huge volcano that has long been thought dormant for more than 3.5 centuries suddenly experienced a drastic increase in its volcanic activities, evacuation were made but by the time the order arrives, it was already too late. 
+And yet, here we are now, alive and breathing, even some of my colleagues are enjoying a warm cup of tea in the venue outside. All is well.
 
-Its nation's self defense forces were overwhelmed by a sea of human that crashes through them, escaping from huge tide of molten rock trying to burry them alive, unfortunately even with their best effort, they were only delaying the inevitable. Those who comed from the earth, will return to it.
-
-Those who survived the initial eruption sadly did not survive the sky-scraping tsunami that followed soon after, within a short day, with indiscriminate cruelty tenths of million of lives were lost. 
-
-The skies darken with ashes, marking the beginning of a great purge.
-
-
-
+"Uhh.. sir? How about my question?" the same student asked again, waking me from my daydream while wiping the silly grin that forms on my face. "What do you think?" I kindly asked back. "We're just lucky then, sir?" he curiously replies in confusion. I smiled again, realizing that today's lecture is going to be a long one.
 
 
 
